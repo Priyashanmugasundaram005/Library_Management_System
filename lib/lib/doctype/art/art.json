@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-22 17:05:07.929122",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "article",
+  "author_name",
+  "available_quantity",
+  "issue_quantity",
+  "return_quantity"
+ ],
+ "fields": [
+  {
+   "fieldname": "article",
+   "fieldtype": "Link",
+   "label": "Article",
+   "options": "Article"
+  },
+  {
+   "fetch_from": "article.author_name",
+   "fieldname": "author_name",
+   "fieldtype": "Data",
+   "label": "Author name"
+  },
+  {
+   "depends_on": "eval: doc.type==='Issue';",
+   "fetch_from": "article.available_quantity",
+   "fieldname": "available_quantity",
+   "fieldtype": "Int",
+   "label": "Available Quantity"
+  },
+  {
+   "fieldname": "return_quantity",
+   "fieldtype": "Int",
+   "label": "Return Quantity"
+  },
+  {
+   "depends_on": "parent.type===\"return\"",
+   "fieldname": "issue_quantity",
+   "fieldtype": "Int",
+   "label": "Issue Quantity"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-01-27 15:39:03.776523",
+ "modified_by": "Administrator",
+ "module": "Lib",
+ "name": "Art",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

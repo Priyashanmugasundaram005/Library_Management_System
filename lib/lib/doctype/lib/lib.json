@@ -1,0 +1,166 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:student_name",
+ "creation": "2026-01-07 10:29:14.025845",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "personal_details_section",
+  "student_name",
+  "login_time",
+  "roll",
+  "completed",
+  "book",
+  "resume_upload",
+  "photo_upload",
+  "barcode",
+  "submit",
+  "enter_your_code",
+  "choose_your_colour",
+  "amount",
+  "duration",
+  "good",
+  "html",
+  "testtttt"
+ ],
+ "fields": [
+  {
+   "fieldname": "personal_details_section",
+   "fieldtype": "Section Break",
+   "label": "Student details"
+  },
+  {
+   "fieldname": "student_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Student name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "login_time",
+   "fieldtype": "Datetime",
+   "label": "Login time"
+  },
+  {
+   "fieldname": "roll",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Roll no",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "book",
+   "fieldtype": "Autocomplete",
+   "label": "author name",
+   "link_filters": "[[\"Book\",\"returned\",\"=\",1]]",
+   "options": "Book"
+  },
+  {
+   "default": "no",
+   "fieldname": "completed",
+   "fieldtype": "Autocomplete",
+   "label": "Completed",
+   "options": "yes"
+  },
+  {
+   "fieldname": "resume_upload",
+   "fieldtype": "Attach",
+   "label": "Resume upload"
+  },
+  {
+   "fieldname": "photo_upload",
+   "fieldtype": "Attach Image",
+   "label": "photo upload"
+  },
+  {
+   "fieldname": "barcode",
+   "fieldtype": "Barcode",
+   "label": "Barcode"
+  },
+  {
+   "fieldname": "submit",
+   "fieldtype": "Button",
+   "label": "submit"
+  },
+  {
+   "fieldname": "enter_your_code",
+   "fieldtype": "Code",
+   "label": "Enter your code"
+  },
+  {
+   "fieldname": "choose_your_colour",
+   "fieldtype": "Color",
+   "label": "choose your colour"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "amount"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Duration",
+   "label": "duration"
+  },
+  {
+   "fieldname": "good",
+   "fieldtype": "Heading",
+   "label": "Good "
+  },
+  {
+   "fieldname": "html",
+   "fieldtype": "HTML",
+   "label": "html"
+  },
+  {
+   "fieldname": "testtttt",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Testtttt"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-08 16:09:36.185840",
+ "modified_by": "Administrator",
+ "module": "Lib",
+ "name": "LIB",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Accounts User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
